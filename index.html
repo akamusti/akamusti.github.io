@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#0b0b14">
-    <meta name="description" content="akaMusti'nin kişisel sitesi. Projeler, sosyal medya ve biraz retro nostalji.">
-    <title>akaMusti ~ kişisel site</title>
+    <meta name="description" content="akaMusti's personal site. Projects, social media and a bit of retro nostalgia.">
+    <title>akaMusti ~ personal site</title>
 
     <link rel="icon" type="image/svg+xml" href="assets/images/spider-favicon.svg">
 
@@ -13,6 +13,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script src="assets/js/i18n.js" defer></script>
   </head>
   <body>
     <header class="hero" id="top">
@@ -21,36 +22,39 @@
 
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow">mahallenin dostu <span>✦</span> friendly neighborhood dev</p>
+          <p class="eyebrow"><span data-i18n="hero.eyebrow">your friendly neighborhood dev</span><span class="star" aria-hidden="true">✦</span></p>
           <h1>aka<span>Musti</span></h1>
-          <p class="hero-tag">
-            Kod yazıyorum, arayüzlerle oynuyorum ve ağlar arasında geziyorum.
-            Eski web'den bir selam, biraz da kahraman enerjisi.
+          <p class="hero-tag" data-i18n="hero.tag">
+            I write code, tinker with interfaces and wander the web. A greeting from the old web, with a bit of hero energy.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#about">beni tanı <span aria-hidden="true">↓</span></a>
-            <a class="btn btn-ghost" href="#projects">projeler <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-primary" href="#about"><span data-i18n="hero.btn1">about me</span> <span aria-hidden="true">↓</span></a>
+            <a class="btn btn-ghost" href="#projects"><span data-i18n="hero.btn2">projects</span> <span aria-hidden="true">↗</span></a>
           </div>
-          <p class="hero-sub">akamusti.github.io ✦ under construction ✦ made with ♥</p>
+          <p class="hero-sub" data-i18n="hero.sub">akamusti.github.io ✦ under construction ✦ made with ♥</p>
         </div>
 
         <figure class="mascot-card">
           <span class="mascot-ping" aria-hidden="true"></span>
-          <img src="assets/images/spider-mascot.svg" alt="Özgün çizilmiş, kırmızı fularlı piksel örümcek maskotu">
-          <figcaption>akaMusti <span>// Web'de gezen</span></figcaption>
+          <img src="assets/images/spider-mascot.svg" data-i18n-alt="mascot.alt" alt="Original pixel-art spider mascot with a red scarf">
+          <figcaption>akaMusti <span data-i18n="mascot.caption">// web wanderer</span></figcaption>
         </figure>
       </div>
     </header>
 
-    <nav class="main-nav" aria-label="Site navigasyonu">
+    <nav class="main-nav" aria-label="Site navigation" data-i18n-aria="nav.aria">
       <div class="wrap nav-inner">
         <a class="nav-brand" href="#top">aka<span>Musti</span></a>
         <div class="nav-links">
-          <a href="#top">⌂ ana sayfa</a>
-          <a href="#about">hakkımda</a>
-          <a href="#social">sosyal</a>
-          <a href="#projects">projeler</a>
+          <a href="#top"><span data-i18n="nav.home">⌂ home</span></a>
+          <a href="#about" data-i18n="nav.about">about</a>
+          <a href="#social" data-i18n="nav.social">social</a>
+          <a href="#projects" data-i18n="nav.projects">projects</a>
           <a class="nav-ext" href="https://github.com/akamusti" target="_blank" rel="noopener noreferrer">github ↗</a>
+          <div class="lang-switch" role="group" aria-label="Language / Dil">
+            <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+            <button type="button" data-lang-btn="tr" aria-pressed="false">TR</button>
+          </div>
         </div>
       </div>
     </nav>
@@ -59,22 +63,23 @@
       <section id="about" aria-labelledby="about-heading">
         <div class="section-head">
           <span class="section-num">01</span>
-          <h2 id="about-heading">about me <span>/ hakkımda</span></h2>
+          <h2 id="about-heading"><span data-i18n="about.title">about me</span> <span class="h2-sub" data-i18n="about.sub">/ who I am</span></h2>
         </div>
 
         <div class="about-grid">
           <article class="card about-text">
-            <p>Kendimce bir seyler üretiyorum. / I make things in my own way. ✦ Kod yazıyorum, arayüzlerle oynuyorum ve biraz da eski web' nostaljisi biriktiriyorum. Bu site, 2000'lerin kişisel sayfalarına küçük bir selam.</p>
-            <p>Merhaba, ben akaMusti. İnternette gezinmeyi, küçük araçlar yapmayı ve gereksiz yere detaylı şeyler öğrenmeyi severim. Hoş geldin! / Welcome, stranger!</p>
+            <p data-i18n="about.p1">I make things in my own way. ✦ I write code, tinker with interfaces and collect a bit of old-web nostalgia. This site is a small salute to 2000s personal pages.</p>
+            <p data-i18n="about.p2">Hi, I'm akaMusti. I love browsing the internet, making little tools and learning things in way too much detail. Welcome, stranger!</p>
           </article>
 
-          <aside class="card powers" aria-label="Yeteneklerim">
-            <h3>güçlerim <span>// power set</span></h3>
+          <aside class="card powers" aria-label="My skills" data-i18n-aria="powers.aria">
+            <h3 data-i18n="powers.title">my powers</h3>
+            <p class="powers-sub" data-i18n="powers.sub">// power set</p>
             <ul class="power-list">
-              <li><span class="power-icon">&lt;/&gt;</span><span>Kod &amp; scripting</span><b>01</b></li>
-              <li><span class="power-icon">◈</span><span>Arayüz tasarımı</span><b>02</b></li>
-              <li><span class="power-icon">▦</span><span>Retro web arkeolojisi</span><b>03</b></li>
-              <li><span class="power-icon">☕</span><span>Kahve ile debug</span><b>04</b></li>
+              <li><span class="power-icon">&lt;/&gt;</span><span data-i18n="powers.1">Code &amp; scripting</span><b>01</b></li>
+              <li><span class="power-icon">◈</span><span data-i18n="powers.2">Interface design</span><b>02</b></li>
+              <li><span class="power-icon">▦</span><span data-i18n="powers.3">Retro web archaeology</span><b>03</b></li>
+              <li><span class="power-icon">☕</span><span data-i18n="powers.4">Debugging with coffee</span><b>04</b></li>
             </ul>
           </aside>
         </div>
@@ -85,7 +90,7 @@
       <section id="social" aria-labelledby="social-heading">
         <div class="section-head">
           <span class="section-num">02</span>
-          <h2 id="social-heading">social <span>/ sosyal medya</span></h2>
+          <h2 id="social-heading"><span data-i18n="social.title">social</span> <span class="h2-sub" data-i18n="social.sub">/ links</span></h2>
         </div>
 
         <ul class="link-grid">
@@ -103,7 +108,7 @@
       <section id="projects" aria-labelledby="projects-heading">
         <div class="section-head">
           <span class="section-num">03</span>
-          <h2 id="projects-heading">projects <span>/ projeler</span></h2>
+          <h2 id="projects-heading"><span data-i18n="projects.title">projects</span> <span class="h2-sub" data-i18n="projects.sub">/ selected work</span></h2>
         </div>
 
         <ul class="link-grid project-grid">
@@ -112,7 +117,7 @@
           <li><a href="https://addons.mozilla.org/en-US/firefox/addon/soundsniff/" target="_blank" rel="noopener noreferrer"><span>Soundsniff</span><b>↗</b></a></li>
           <li><a href="https://codeberg.org/akaMusti/letterboxdwheel" target="_blank" rel="noopener noreferrer"><span>Letterboxd Wheel</span><b>↗</b></a></li>
           <li><a href="https://codeberg.org/akaMusti/flowsharp" target="_blank" rel="noopener noreferrer"><span>Flowsharp</span><b>↗</b></a></li>
-          <li><a href="https://akamusti.github.io/online-futbol/" target="_blank" rel="noopener noreferrer"><span>Futbolcu Mezatı</span><b>↗</b></a></li>
+          <li><a href="https://akamusti.github.io/online-futbol/" target="_blank" rel="noopener noreferrer"><span data-i18n="project.football">Football Auction</span><b>↗</b></a></li>
         </ul>
       </section>
 
@@ -120,9 +125,9 @@
 
     <footer class="footer">
       <div class="wrap footer-inner">
-        <p class="signoff">by akaMusti ✦ made with ♥, HTML &amp; a little nostalgia</p>
+        <p class="signoff" data-i18n="footer.signoff">by akaMusti ✦ made with ♥, HTML &amp; a little nostalgia</p>
         <p class="credits">
-          önceki dönem grafikleri:
+          <span data-i18n="footer.credits">graphics from the earlier era:</span>
           <a href="https://kenney.nl/" target="_blank" rel="noopener noreferrer">Kenney (CC0)</a>,
           <a href="https://goooby.neocities.org/graphics" target="_blank" rel="noopener noreferrer">goooby</a> &amp;
           <a href="https://milo-html.neocities.org/my-art" target="_blank" rel="noopener noreferrer">milo-html</a>

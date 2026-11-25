@@ -137,9 +137,9 @@ a {
   text-transform: uppercase;
 }
 
-.eyebrow span {
+.eyebrow .star {
   color: var(--red);
-  margin: 0 6px;
+  margin-left: 10px;
 }
 
 .hero h1 {
@@ -348,6 +348,40 @@ a {
   color: var(--blue-bright);
 }
 
+/* dil seçici */
+.lang-switch {
+  display: inline-flex;
+  margin-left: 4px;
+  border: 1px solid var(--line);
+}
+
+.lang-switch button {
+  padding: 4px 10px;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.lang-switch button + button {
+  border-left: 1px solid var(--line);
+}
+
+.lang-switch button:hover {
+  color: var(--cream);
+  background: rgba(255, 243, 214, 0.08);
+}
+
+.lang-switch button.is-active {
+  color: #0b0b14;
+  background: var(--red);
+}
+
 /* ---------- bölümler ---------- */
 main {
   padding-bottom: 40px;
@@ -379,7 +413,7 @@ section {
   color: var(--cream);
 }
 
-.section-head h2 span {
+.section-head h2 .h2-sub {
   color: var(--muted);
   font-size: 0.68em;
   font-weight: 500;
@@ -411,17 +445,15 @@ section {
 }
 
 .powers h3 {
-  margin: 0 0 16px;
+  margin: 0 0 4px;
   font-family: var(--font-pixel);
   font-size: 0.72rem;
   line-height: 1.6;
   color: var(--cream);
 }
 
-.powers h3 span {
-  display: block;
-  margin-top: 6px;
-  font-family: var(--font-body);
+.powers-sub {
+  margin: 0 0 16px;
   font-size: 0.75rem;
   font-weight: 500;
   color: var(--muted);
@@ -586,7 +618,8 @@ section {
 }
 
 /* ---------- erişilebilirlik / uyum ---------- */
-a:focus-visible {
+a:focus-visible,
+button:focus-visible {
   outline: 2px solid var(--blue-bright);
   outline-offset: 3px;
 }
