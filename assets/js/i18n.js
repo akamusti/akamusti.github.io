@@ -11,10 +11,10 @@
       "meta.description": "akaMusti's personal site. Projects, social media and a bit of retro nostalgia.",
 
       "hero.eyebrow": "your friendly neighborhood dev",
-      "hero.tag": "I write code, tinker with interfaces and wander the web. A greeting from the old web, with a bit of hero energy.",
-      "hero.btn1": "about me",
-      "hero.btn2": "projects",
-      "hero.sub": "akamusti.github.io ✦ under construction ✦ made with ♥",
+      "hero.tag": "I build desktop and web tools, experiment with interfaces, and wander the wider web—one project at a time.",
+      "hero.btn1": "projects",
+      "hero.btn2": "about me",
+      "hero.sub": "akamusti.github.io ✦ a small corner of the web ✦ made with ♥",
 
       "mascot.alt": "Original pixel-art spider mascot with a red scarf",
       "mascot.caption": "// web wanderer",
@@ -24,6 +24,7 @@
       "nav.about": "about",
       "nav.social": "social",
       "nav.projects": "projects",
+      "nav.menu": "Menu",
 
       "about.title": "about me",
       "about.sub": "/ who I am",
@@ -44,6 +45,15 @@
       "projects.title": "projects",
       "projects.sub": "/ selected work",
       "project.football": "Football Auction",
+      "project.kestrel.description": "A Raycast-inspired keyboard command palette for KDE Plasma.",
+      "project.pomodoro.description": "A sleek, distraction-free Pomodoro timer for desktop.",
+      "project.soundsniff.description": "Recognize music playing in your browser.",
+      "project.letterboxd.description": "Pick a film at random from your Letterboxd watchlist.",
+      "project.flowsharp.description": "A browser-based flowchart editor and step-by-step interpreter for learning C# and algorithms.",
+      "project.football.description": "Auction for an 11-player team, followed by a match simulation.",
+      "project.tag.firefox": "Firefox add-on",
+      "project.tag.web": "Web app",
+      "project.tag.game": "Game",
 
       "footer.signoff": "by akaMusti ✦ made with ♥, HTML & a little nostalgia",
       "footer.credits": "graphics from the earlier era:"
@@ -53,11 +63,11 @@
       "meta.title": "akaMusti ~ kişisel site",
       "meta.description": "akaMusti'nin kişisel sitesi. Projeler, sosyal medya ve biraz retro nostalji.",
 
-      "hero.eyebrow": "mahallenin dostu örümcek kahraman",
-      "hero.tag": "Kod yazıyorum, arayüzlerle oynuyorum ve ağlar arasında geziyorum. Eski web'den bir selam, biraz da kahraman enerjisi.",
-      "hero.btn1": "beni tanı",
-      "hero.btn2": "projeler",
-      "hero.sub": "akamusti.github.io ✦ yapım aşamasında ✦ ♥ ile yapıldı",
+      "hero.eyebrow": "mahallenin dostu geliştirici",
+      "hero.tag": "Masaüstü ve web için araçlar geliştiriyor, arayüzlerle deney yapıyor ve interneti keşfediyorum.",
+      "hero.btn1": "projeler",
+      "hero.btn2": "hakkımda",
+      "hero.sub": "akamusti.github.io ✦ web'deki küçük köşem ✦ ♥ ile yapıldı",
 
       "mascot.alt": "Özgün çizilmiş, kırmızı fularlı piksel örümcek maskotu",
       "mascot.caption": "// web'de gezen",
@@ -67,19 +77,20 @@
       "nav.about": "hakkımda",
       "nav.social": "sosyal",
       "nav.projects": "projeler",
+      "nav.menu": "Menü",
 
       "about.title": "hakkımda",
       "about.sub": "/ biraz daha",
-      "about.p1": "Kendimce bir şeyler üretiyorum. ✦ Kod yazıyorum, arayüzlerle oynuyorum ve biraz da eski web' nostaljisi biriktiriyorum. Bu site, 2000'lerin kişisel sayfalarına küçük bir selam.",
+      "about.p1": "Kendimce bir şeyler üretiyorum. ✦ Kod yazıyor, arayüzleri kurcalıyor ve eski web nostaljisini biriktiriyorum. Bu site, 2000'lerin kişisel sayfalarına küçük bir selam.",
       "about.p2": "Merhaba, ben akaMusti. İnternette gezinmeyi, küçük araçlar yapmayı ve gereksiz yere detaylı şeyler öğrenmeyi severim. Hoş geldin!",
 
       "powers.aria": "Yeteneklerim",
       "powers.title": "güçlerim",
       "powers.sub": "// güç seti",
-      "powers.1": "Kod & scripting",
+      "powers.1": "Kod ve betik",
       "powers.2": "Arayüz tasarımı",
       "powers.3": "Retro web arkeolojisi",
-      "powers.4": "Kahve ile debug",
+      "powers.4": "Kahve eşliğinde hata ayıklama",
 
       "social.title": "sosyal",
       "social.sub": "/ bağlantılar",
@@ -87,6 +98,15 @@
       "projects.title": "projeler",
       "projects.sub": "/ seçilmiş işler",
       "project.football": "Futbolcu Mezatı",
+      "project.kestrel.description": "KDE Plasma için, Raycast'ten esinlenen klavye komut paleti.",
+      "project.pomodoro.description": "Masaüstü için sade ve dikkat dağıtmayan Pomodoro sayacı.",
+      "project.soundsniff.description": "Tarayıcıda çalan müziği tanıyan Firefox eklentisi.",
+      "project.letterboxd.description": "Letterboxd izleme listenizden rastgele bir film seçin.",
+      "project.flowsharp.description": "C# ve algoritma öğrenimi için tarayıcı tabanlı akış şeması editörü ve adım adım yorumlayıcı.",
+      "project.football.description": "11 kişilik takımınızı açık artırmayla kurun, ardından maç simülasyonunu izleyin.",
+      "project.tag.firefox": "Firefox eklentisi",
+      "project.tag.web": "Web uygulaması",
+      "project.tag.game": "Oyun",
 
       "footer.signoff": "akaMusti tarafından ✦ ♥, HTML ve biraz nostalji ile yapıldı",
       "footer.credits": "önceki dönem grafikleri:"
@@ -163,6 +183,30 @@
 
   document.addEventListener("DOMContentLoaded", function () {
     applyLanguage(readSavedLanguage());
+
+    var menuToggle = document.querySelector("[data-nav-toggle]");
+    var navLinks = document.getElementById("site-nav-links");
+    if (menuToggle && navLinks) {
+      function setMenuOpen(isOpen) {
+        navLinks.classList.toggle("is-open", isOpen);
+        menuToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+      }
+
+      menuToggle.addEventListener("click", function () {
+        setMenuOpen(menuToggle.getAttribute("aria-expanded") !== "true");
+      });
+
+      navLinks.addEventListener("click", function (event) {
+        if (event.target.closest("a")) setMenuOpen(false);
+      });
+
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && menuToggle.getAttribute("aria-expanded") === "true") {
+          setMenuOpen(false);
+          menuToggle.focus();
+        }
+      });
+    }
 
     var buttons = document.querySelectorAll("[data-lang-btn]");
     for (var i = 0; i < buttons.length; i++) {
