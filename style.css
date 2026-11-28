@@ -1,18 +1,21 @@
-/* akaMusti — sade sosyal bağlantı kartı */
+/* akaMusti — koyu, sade sosyal bağlantı kartı
+   Kırmızı / mavi Spiderman paleti; yumuşak kontrast, parlaklık yok. */
 
 :root {
   font-family: "Inter", system-ui, -apple-system, sans-serif;
   font-optical-sizing: auto;
   font-size: 14px;
 
-  --col-green: hsl(124, 31%, 52%);
-  --col-white: hsl(0, 0%, 100%);
-  --col-grey-400: hsl(0, 0%, 70%);
-  --col-grey-700: hsl(0, 0%, 20%);
-  --col-grey-800: hsl(0, 0%, 12%);
-  --col-grey-900: hsl(0, 0%, 8%);
+  --bg: #0a0c10;
+  --card: #12161d;
+  --card-2: #171d26;
+  --text: #e6e8eb;
+  --muted: #9aa1ac;
+  --red: #b8444f;
+  --blue: #5b85b0;
+  --line: rgba(230, 232, 235, 0.08);
 
-  color: var(--col-white);
+  color: var(--text);
 }
 
 /* Sıfırlama */
@@ -30,7 +33,7 @@ a {
   text-decoration: none;
 }
 
-/* Genel */
+/* Sayfa */
 body {
   display: flex;
   justify-content: center;
@@ -40,109 +43,193 @@ body {
   min-height: 100svh;
   padding: 2rem 1rem;
 
-  background-color: var(--col-grey-900);
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(ellipse 50% 40% at 12% 8%, rgba(184, 68, 79, 0.09), transparent 70%),
+    radial-gradient(ellipse 50% 45% at 88% 92%, rgba(91, 133, 176, 0.08), transparent 70%);
+  background-attachment: fixed;
 }
 
+/* Kart */
 .socials-card {
-  width: 400px;
+  position: relative;
+
+  width: 420px;
   max-width: 100%;
 
-  padding: 3rem;
-  border-radius: 1rem;
+  padding: 2.75rem 2.5rem;
+  border: 1px solid var(--line);
+  border-radius: 18px;
 
-  background-color: var(--col-grey-800);
+  background: linear-gradient(155deg, var(--card-2), var(--card) 60%);
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.035);
 }
 
+/* Kartın üstündeki ince kırmızı→mavi çizgi */
+.socials-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 2.5rem;
+  right: 2.5rem;
+  height: 2px;
+  border-radius: 0 0 2px 2px;
+  background: linear-gradient(90deg, var(--red), var(--blue));
+  opacity: 0.75;
+}
+
+/* Profil */
 .profile {
+  position: relative;
   display: flex;
   flex-direction: column;
-  justify-content: center;
   align-items: center;
+  isolation: isolate;
+  text-align: center;
+}
+
+/* Fotoğrafın arkasındaki yumuşak ışık */
+.profile::before {
+  content: "";
+  position: absolute;
+  top: -1.5rem;
+  left: 50%;
+  width: 190px;
+  height: 190px;
+  transform: translateX(-50%);
+  z-index: -1;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(184, 68, 79, 0.14), transparent 68%);
+  pointer-events: none;
 }
 
 .profile-photo {
-  width: 8rem;
-  height: 8rem;
-  aspect-ratio: 1;
+  width: 7.5rem;
+  height: 7.5rem;
   object-fit: cover;
   border-radius: 50%;
-  margin-bottom: 1.5rem;
+  margin-bottom: 1.25rem;
+  box-shadow:
+    0 0 0 3px var(--card),
+    0 0 0 4px rgba(184, 68, 79, 0.55),
+    0 10px 24px rgba(0, 0, 0, 0.4);
 }
 
 .profile-name {
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  font-size: 1.6rem;
   font-weight: 600;
-  font-size: 1.75rem;
-  margin-bottom: 0.5rem;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.profile-name span {
+  color: var(--red);
 }
 
 .profile-bio {
-  text-align: center;
-  margin: 1rem 0 2rem;
-  color: var(--col-grey-400);
-  line-height: 1.6;
+  max-width: 20rem;
+  margin: 0.75rem 0 2rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.65;
 }
 
+/* Bağlantılar */
 .links {
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  align-items: center;
-
-  gap: 1.125rem;
-}
-
-.link-item {
-  width: 100%;
+  gap: 0.7rem;
 }
 
 .link-item a {
   display: flex;
-  justify-content: center;
   align-items: center;
+  gap: 0.75rem;
 
-  width: 100%;
+  padding: 0.95rem 1.1rem;
 
-  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: rgba(255, 255, 255, 0.025);
 
-  background-color: var(--col-grey-700);
-  color: var(--col-white);
+  color: var(--text);
+  font-size: 0.95rem;
+  font-weight: 600;
 
-  border-radius: 0.5rem;
+  transition:
+    background-color 0.22s ease,
+    border-color 0.22s ease,
+    transform 0.22s ease;
+}
 
-  font-size: 1.125rem;
-  font-weight: 700;
+/* Link başındaki küçük nokta */
+.link-item a::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  flex: 0 0 6px;
+  border-radius: 50%;
+  background: var(--red);
+  opacity: 0.75;
+  transition: background-color 0.22s ease, opacity 0.22s ease;
+}
 
-  transition: background-color 0.2s, color 0.2s, transform 0.2s;
+/* Link sonundaki ok: varsayılan gizli, hover'da belirir */
+.link-item a::after {
+  content: "↗";
+  margin-left: auto;
+  font-size: 0.9rem;
+  color: var(--blue);
+  opacity: 0;
+  transform: translate(-4px, 4px);
+  transition: opacity 0.22s ease, transform 0.22s ease;
 }
 
 .link-item a:hover,
 .link-item a:focus-visible {
-  background-color: var(--col-green);
-  color: var(--col-grey-900);
+  background: rgba(184, 68, 79, 0.09);
+  border-color: rgba(184, 68, 79, 0.4);
+  transform: translateY(-2px);
+}
+
+.link-item a:hover::before,
+.link-item a:focus-visible::before {
+  background: var(--blue);
+  opacity: 1;
+}
+
+.link-item a:hover::after,
+.link-item a:focus-visible::after {
+  opacity: 1;
+  transform: translate(0, 0);
 }
 
 .link-item a:active {
-  transform: scale(0.98);
+  transform: translateY(0);
 }
 
 :focus-visible {
-  outline: 2px solid var(--col-green);
+  outline: 2px solid var(--blue);
   outline-offset: 3px;
 }
 
 /* Mobil */
 @media (width < 600px) {
-  body {
-    padding: 1rem;
+  .socials-card {
+    padding: 2.25rem 1.5rem;
   }
 
-  .socials-card {
-    padding: 2rem;
+  .socials-card::before {
+    left: 1.5rem;
+    right: 1.5rem;
   }
 
   .profile-photo {
-    width: 6rem;
-    height: 6rem;
+    width: 6.5rem;
+    height: 6.5rem;
   }
 }
 
