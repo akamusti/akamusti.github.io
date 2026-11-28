@@ -39,11 +39,14 @@ body {
   min-height: 100vh;
   min-height: 100svh;
   padding: 2rem 1rem;
+  overflow-x: hidden;
 
   background-color: var(--col-grey-900);
 }
 
 .socials-card {
+  position: relative;
+
   width: 400px;
   max-width: 100%;
 
@@ -51,6 +54,52 @@ body {
   border-radius: 1rem;
 
   background-color: var(--col-grey-800);
+}
+
+/* kartın köşelerindeki örümcek ağları */
+.web {
+  position: absolute;
+  z-index: 0;
+
+  width: 180px;
+  height: 180px;
+
+  background: url("assets/images/spider-web.svg") no-repeat center / contain;
+  opacity: 0.22;
+  pointer-events: none;
+}
+
+/* dört köşeden dışarı doğru açılan ağlar */
+.web-tl {
+  top: -10px;
+  left: -10px;
+  transform: rotate(180deg);
+  transform-origin: top left;
+}
+
+.web-tr {
+  top: 20%;
+  left: calc(100% + 10px);
+  transform: rotate(270deg);
+  transform-origin: top left;
+}
+
+.web-bl {
+  top: calc(100% + 10px);
+  left: -10px;
+  transform: rotate(90deg);
+  transform-origin: top left;
+}
+
+.web-br {
+  top: calc(100% + 10px);
+  left: calc(100% + 10px);
+}
+
+.profile,
+.links {
+  position: relative;
+  z-index: 1;
 }
 
 .profile {
@@ -143,6 +192,32 @@ body {
   .profile-photo {
     width: 6rem;
     height: 6rem;
+  }
+
+  .web {
+    width: 130px;
+    height: 130px;
+    opacity: 0.14;
+  }
+
+  .web-tl {
+    top: -5px;
+    left: -5px;
+  }
+
+  .web-tr {
+    top: 14%;
+    left: calc(100% + 5px);
+  }
+
+  .web-bl {
+    top: calc(100% + 5px);
+    left: -5px;
+  }
+
+  .web-br {
+    top: calc(100% + 5px);
+    left: calc(100% + 5px);
   }
 }
 
