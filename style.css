@@ -1,228 +1,133 @@
-/* akaMusti — sade sosyal bağlantı kartı */
-
 :root {
-  font-family: "Inter", system-ui, -apple-system, sans-serif;
-  font-optical-sizing: auto;
-  font-size: 14px;
-
-  --col-accent: hsl(355, 50%, 45%);
-  --col-white: hsl(0, 0%, 94%);
-  --col-grey-400: hsl(210, 10%, 70%);
-  --col-grey-700: hsl(215, 14%, 20%);
-  --col-grey-800: hsl(220, 16%, 12%);
-  --col-grey-900: hsl(225, 20%, 7%);
-
-  color: var(--col-white);
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --accent: hsl(355, 62%, 52%);
+  --accent-dark: hsl(355, 62%, 42%);
+  --text: hsl(0, 0%, 94%);
+  --muted: hsl(210, 10%, 70%);
+  --card: hsl(220, 16%, 12%);
+  --button: hsl(215, 14%, 20%);
+  --background: hsl(225, 20%, 7%);
 }
 
-/* Sıfırlama */
 * {
-  padding: 0;
-  margin: 0;
   box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-ul {
-  list-style: none;
-}
-
-a {
-  text-decoration: none;
-}
-
-/* Genel */
 body {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-
   min-height: 100vh;
   min-height: 100svh;
-  padding: 2rem 1rem;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
   overflow-x: hidden;
-
-  background-color: var(--col-grey-900);
+  background:
+    radial-gradient(circle at 50% 0%, hsla(355, 62%, 52%, 0.08), transparent 22rem),
+    var(--background);
+  color: var(--text);
 }
 
 .socials-card {
-  position: relative;
-
-  width: 400px;
-  max-width: 100%;
-
+  width: min(400px, 100%);
   padding: 3rem;
+  border: 1px solid hsla(0, 0%, 100%, 0.06);
   border-radius: 1rem;
-
-  background-color: var(--col-grey-800);
-}
-
-/* kartın köşelerindeki örümcek ağları */
-.web {
-  position: absolute;
-  z-index: 0;
-
-  width: 180px;
-  height: 180px;
-
-  background: url("assets/images/spider-web.svg") no-repeat center / contain;
-  opacity: 0.22;
-  pointer-events: none;
-}
-
-/* dört köşeden dışarı doğru açılan ağlar */
-.web-tl {
-  top: -10px;
-  left: -10px;
-  transform: rotate(180deg);
-  transform-origin: top left;
-}
-
-.web-tr {
-  top: 20%;
-  left: calc(100% + 10px);
-  transform: rotate(270deg);
-  transform-origin: top left;
-}
-
-.web-bl {
-  top: calc(100% + 10px);
-  left: -10px;
-  transform: rotate(90deg);
-  transform-origin: top left;
-}
-
-.web-br {
-  top: calc(100% + 10px);
-  left: calc(100% + 10px);
-}
-
-.profile,
-.links {
-  position: relative;
-  z-index: 1;
+  background:
+    linear-gradient(145deg, hsla(0, 0%, 100%, 0.025), transparent 35%),
+    var(--card);
+  box-shadow: 0 24px 60px hsla(0, 0%, 0%, 0.28);
 }
 
 .profile {
   display: flex;
   flex-direction: column;
-  justify-content: center;
   align-items: center;
+  text-align: center;
 }
 
-.profile-photo {
+.profile-image {
   width: 8rem;
   height: 8rem;
-  aspect-ratio: 1;
-  object-fit: cover;
+  margin-bottom: 1.25rem;
+  border: 3px solid hsla(0, 0%, 100%, 0.08);
   border-radius: 50%;
-  margin-bottom: 1.5rem;
+  object-fit: cover;
+  box-shadow: 0 10px 30px hsla(0, 0%, 0%, 0.25);
 }
 
 .profile-name {
-  font-weight: 600;
   font-size: 1.75rem;
-  margin-bottom: 0.5rem;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
 }
 
-.profile-bio {
-  text-align: center;
-  margin: 1rem 0 2rem;
-  color: var(--col-grey-400);
-  line-height: 1.6;
+.profile-description {
+  max-width: 22rem;
+  margin: 0.75rem 0 1.75rem;
+  color: var(--muted);
+  line-height: 1.65;
 }
 
 .links {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-
-  gap: 1.125rem;
-}
-
-.link-item {
-  width: 100%;
+  display: grid;
+  gap: 0.875rem;
+  list-style: none;
 }
 
 .link-item a {
   display: flex;
-  justify-content: center;
+  min-height: 3.25rem;
   align-items: center;
-
-  width: 100%;
-
-  padding: 1rem;
-
-  background-color: var(--col-grey-700);
-  color: var(--col-white);
-
-  border-radius: 0.5rem;
-
-  font-size: 1.125rem;
+  justify-content: center;
+  border: 1px solid hsla(0, 0%, 100%, 0.04);
+  border-radius: 0.6rem;
+  background: var(--button);
+  color: var(--text);
+  font-size: 1rem;
   font-weight: 700;
-
-  transition: background-color 0.2s, color 0.2s, transform 0.2s;
+  text-decoration: none;
+  transition:
+    background-color 160ms ease,
+    border-color 160ms ease,
+    color 160ms ease,
+    transform 160ms ease;
 }
 
-.link-item a:hover,
-.link-item a:focus-visible {
-  background-color: var(--col-accent);
-  color: var(--col-grey-900);
+.link-item a:hover {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: hsl(0, 0%, 100%);
+  transform: translateY(-2px);
 }
 
 .link-item a:active {
-  transform: scale(0.98);
+  background: var(--accent-dark);
+  transform: translateY(0);
 }
 
-:focus-visible {
-  outline: 2px solid var(--col-accent);
+.link-item a:focus-visible {
+  outline: 2px solid var(--accent);
   outline-offset: 3px;
 }
 
-/* Mobil */
-@media (width < 600px) {
+@media (max-width: 480px) {
   body {
     padding: 1rem;
   }
 
   .socials-card {
-    padding: 2rem;
+    padding: 2rem 1.25rem;
   }
 
-  .profile-photo {
-    width: 6rem;
-    height: 6rem;
-  }
-
-  .web {
-    width: 130px;
-    height: 130px;
-    opacity: 0.14;
-  }
-
-  .web-tl {
-    top: -5px;
-    left: -5px;
-  }
-
-  .web-tr {
-    top: 14%;
-    left: calc(100% + 5px);
-  }
-
-  .web-bl {
-    top: calc(100% + 5px);
-    left: -5px;
-  }
-
-  .web-br {
-    top: calc(100% + 5px);
-    left: calc(100% + 5px);
+  .profile-image {
+    width: 6.5rem;
+    height: 6.5rem;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  * {
-    transition: none !important;
+  .link-item a {
+    transition: none;
   }
 }
