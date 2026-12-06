@@ -1,12 +1,40 @@
 :root {
   font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
-  --accent: hsl(355, 62%, 52%);
-  --accent-dark: hsl(355, 62%, 42%);
-  --text: hsl(0, 0%, 94%);
-  --muted: hsl(210, 10%, 70%);
-  --card: hsl(220, 16%, 12%);
-  --button: hsl(215, 14%, 20%);
-  --background: hsl(225, 20%, 7%);
+
+  /* Catppuccin Mocha palette */
+  --rosewater: #f5e0dc;
+  --flamingo: #f2cdcd;
+  --pink: #f5c2e7;
+  --mauve: #cba6f7;
+  --red: #f38ba8;
+  --maroon: #eba0ac;
+  --peach: #fab387;
+  --yellow: #f9e2af;
+  --green: #a6e3a1;
+  --teal: #94e2d5;
+  --sky: #89dceb;
+  --sapphire: #74c7ec;
+  --blue: #89b4fa;
+  --lavender: #b4befe;
+  --text: #cdd6f4;
+  --subtext0: #a6adc8;
+  --overlay2: #9399b2;
+  --overlay0: #6c7086;
+  --surface2: #585b70;
+  --surface1: #45475a;
+  --surface0: #313244;
+  --base: #1e1e2e;
+  --mantle: #181825;
+  --crust: #11111b;
+
+  /* Semantic roles */
+  --accent: var(--red);
+  --accent-dark: var(--maroon);
+  --on-accent: var(--crust);
+  --muted: var(--subtext0);
+  --card: var(--mantle);
+  --button: var(--surface0);
+  --background: var(--crust);
 }
 
 * {
@@ -23,7 +51,7 @@ body {
   padding: 1.5rem;
   overflow-x: hidden;
   background:
-    radial-gradient(circle at 50% 0%, hsla(355, 62%, 52%, 0.08), transparent 22rem),
+    radial-gradient(circle at 50% 0%, color-mix(in srgb, var(--red) 12%, transparent), transparent 22rem),
     var(--background);
   color: var(--text);
 }
@@ -31,12 +59,12 @@ body {
 .socials-card {
   width: min(400px, 100%);
   padding: 3rem;
-  border: 1px solid hsla(0, 0%, 100%, 0.06);
+  border: 1px solid color-mix(in srgb, var(--overlay2) 22%, transparent);
   border-radius: 1rem;
   background:
-    linear-gradient(145deg, hsla(0, 0%, 100%, 0.025), transparent 35%),
+    linear-gradient(145deg, color-mix(in srgb, var(--surface0) 45%, transparent), transparent 35%),
     var(--card);
-  box-shadow: 0 24px 60px hsla(0, 0%, 0%, 0.28);
+  box-shadow: 0 24px 60px color-mix(in srgb, var(--crust) 65%, transparent);
 }
 
 .profile {
@@ -50,10 +78,10 @@ body {
   width: 8rem;
   height: 8rem;
   margin-bottom: 1.25rem;
-  border: 3px solid hsla(0, 0%, 100%, 0.08);
+  border: 3px solid var(--surface2);
   border-radius: 50%;
   object-fit: cover;
-  box-shadow: 0 10px 30px hsla(0, 0%, 0%, 0.25);
+  box-shadow: 0 10px 30px color-mix(in srgb, var(--crust) 60%, transparent);
 }
 
 .profile-name {
@@ -80,7 +108,7 @@ body {
   min-height: 3.25rem;
   align-items: center;
   justify-content: center;
-  border: 1px solid hsla(0, 0%, 100%, 0.04);
+  border: 1px solid var(--surface1);
   border-radius: 0.6rem;
   background: var(--button);
   color: var(--text);
@@ -97,12 +125,13 @@ body {
 .link-item a:hover {
   border-color: var(--accent);
   background: var(--accent);
-  color: hsl(0, 0%, 100%);
+  color: var(--on-accent);
   transform: translateY(-2px);
 }
 
 .link-item a:active {
   background: var(--accent-dark);
+  color: var(--on-accent);
   transform: translateY(0);
 }
 
