@@ -2,16 +2,16 @@
 <html lang="tr">
   <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="theme-color" content="#1e1e2e">
-    <meta name="description" content="Ben Musti. Kod, müzik, filmler ve internette bıraktığım izler.">
+    <meta name="description" content="Ben Musti. Anlatılacak bir şey yok.">
     <title>akaMusti</title>
     <link rel="canonical" href="https://akamusti.github.io/">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="tr_TR">
     <meta property="og:site_name" content="akaMusti">
     <meta property="og:title" content="akaMusti">
-    <meta property="og:description" content="Ben Musti. Kod, müzik, filmler ve internette bıraktığım izler.">
+    <meta property="og:description" content="Ben Musti. Anlatılacak bir şey yok.">
     <meta property="og:url" content="https://akamusti.github.io/">
     <meta property="og:image" content="https://akamusti.github.io/assets/images/profile.jpg">
     <meta property="og:image:width" content="735">
@@ -20,98 +20,72 @@
     <meta name="twitter:card" content="summary">
 
     <link rel="icon" type="image/jpeg" href="assets/images/profile.jpg">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="style.css">
   </head>
-  <body id="top">
-    <a class="skip-link" href="#kesfet">Bağlantılara geç</a>
-    <div class="site-shell">
-      <header class="site-header">
-        <a class="wordmark" href="#top" aria-label="akaMusti, sayfa başı"><span class="brand-mark" aria-hidden="true">✳</span> akaMusti</a>
-        <span class="header-note">Kendi hâlinde bir internet köşesi.</span>
-        <a class="header-link" href="#kesfet">Etrafa bak <span aria-hidden="true">↘</span></a>
+  <body>
+    <main class="page">
+      <header class="profile">
+        <img class="avatar" src="assets/images/profile.jpg" alt="akaMusti profil görseli" width="735" height="744" fetchpriority="high">
+        <div class="identity">
+          <h1>akaMusti</h1>
+          <p>Ben Musti. Anlatılacak bir şey yok.</p>
+        </div>
       </header>
-      <main>
-        <section class="hero" aria-labelledby="hero-title">
-          <div class="hero-copy">
-            <h1 id="hero-title">Ben Musti.<br><span>Gerisi</span><br>internette.</h1>
-            <div class="hero-bottom">
-              <p>Anlatılacak bir şey yok.<br>Ama bakılacak birkaç şey var.</p>
-              <a class="explore-link" href="#kesfet" aria-label="Bağlantıları keşfet"><span aria-hidden="true">↓</span></a>
-            </div>
-          </div>
-          <div class="portrait-scene">
-            <span class="orbit" aria-hidden="true"></span>
-            <span class="portrait-spark" aria-hidden="true">✳</span>
-            <figure class="photo-print">
-              <img src="assets/images/profile.jpg" alt="Kahve içen Örümcek Adam çizimli akaMusti profil görseli" width="735" height="744" fetchpriority="high">
-              <figcaption><span>akaMusti</span><span aria-hidden="true">:) </span></figcaption>
-            </figure>
-            <span class="portrait-note">evet, benim.</span>
-          </div>
-        </section>
-        <section class="discovery" id="kesfet" aria-labelledby="discovery-title">
-          <div class="section-heading">
-            <h2 id="discovery-title">Aynı ben.<br><span>Farklı sekmeler.</span></h2>
-            <p>Birini seç. Biraz kaybol.<br>Hepsi yeni bir sekmede açılır.</p>
-          </div>
-          <nav aria-label="Profillerim">
-            <ul class="destinations">
-              <li class="destination twitter">
-                <a href="https://x.com/aakamusti" target="_blank" rel="noopener noreferrer">
-                  <div class="card-top"><span class="platform-symbol" aria-hidden="true">X</span><span class="outbound"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
-                  <div class="card-copy"><h3>Twitter / X</h3><p>Aklımdan geçenler.</p></div>
-                </a>
-              </li>
-              <li class="destination tangled">
-                <a href="https://tangled.org/akamusti.tngl.sh" target="_blank" rel="noopener noreferrer">
-                  <div class="card-top"><span class="platform-symbol" aria-hidden="true">⌘</span><span class="outbound"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
-                  <div class="card-copy"><h3>Tangled</h3><p>Kodun başka bir köşesi.</p></div>
-                </a>
-              </li>
-              <li class="destination github">
-                <a href="https://github.com/akamusti" target="_blank" rel="noopener noreferrer">
-                  <div class="card-top"><span class="platform-symbol" aria-hidden="true">&lt;/&gt;</span><span class="outbound"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
-                  <div class="card-copy"><h3>GitHub</h3><p>Bir şeyler kurcalıyorum. Kodlar burada.</p></div>
-                  <span class="code-art" aria-hidden="true">{<span>✳</span>}</span>
-                </a>
-              </li>
-              <li class="destination spotify">
-                <a href="https://open.spotify.com/user/31wxrxbnvws63sdriqfgkuebnpma?si=0bbf3c60ed25491c" target="_blank" rel="noopener noreferrer">
-                  <div class="card-top"><span class="platform-symbol" aria-hidden="true">♫</span><span class="outbound"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
-                  <div class="card-copy"><h3>Spotify</h3><p>Arka planda ne çalıyor?</p></div>
-                  <span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
-                </a>
-              </li>
-              <li class="destination letterboxd">
-                <a href="https://boxd.it/hV36p" target="_blank" rel="noopener noreferrer">
-                  <div class="card-top"><span class="platform-symbol" aria-hidden="true">●●●</span><span class="outbound"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
-                  <div class="card-copy"><h3>Letterboxd</h3><p>Bir film daha.</p></div>
-                </a>
-              </li>
-              <li class="destination serializd">
-                <a href="https://srlzd.com/u/akaMusti" target="_blank" rel="noopener noreferrer">
-                  <div class="card-top"><span class="platform-symbol" aria-hidden="true">▤</span><span class="outbound"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
-                  <div class="card-copy"><h3>Serializd</h3><p>Son bir bölüm.</p></div>
-                </a>
-              </li>
-              <li class="destination codeberg">
-                <a href="https://codeberg.org/akaMusti" target="_blank" rel="noopener noreferrer">
-                  <div class="card-top"><span class="platform-symbol" aria-hidden="true">△</span><span class="outbound"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
-                  <div class="card-copy"><h3>Codeberg</h3><p>Kodun diğer adresi.</p></div>
-                </a>
-              </li>
-            </ul>
-          </nav>
-        </section>
-      </main>
-      <footer class="site-footer">
-        <p>Bir sekmede denk geliriz.</p>
-        <a href="#top">Başa dön <span aria-hidden="true">↑</span></a>
-        <span class="footer-signature">akaMusti <span aria-hidden="true">✳</span></span>
-      </footer>
-    </div>
+      <nav class="links" aria-label="Profillerim">
+        <ul>
+          <li>
+            <a class="profile-link x" href="https://x.com/aakamusti" target="_blank" rel="noopener noreferrer">
+              <svg class="platform-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 4 14 16M19 4 5 20"/></svg>
+              <span>Twitter / X</span>
+              <svg class="external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="profile-link tangled" href="https://tangled.org/akamusti.tngl.sh" target="_blank" rel="noopener noreferrer">
+              <svg class="platform-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8h8v8H8zM8 8H5a3 3 0 1 1 3-3v3Zm8 0V5a3 3 0 1 1 3 3h-3ZM8 16v3a3 3 0 1 1-3-3h3Zm8 0h3a3 3 0 1 1-3 3v-3Z"/></svg>
+              <span>Tangled</span>
+              <svg class="external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="profile-link github" href="https://github.com/akamusti" target="_blank" rel="noopener noreferrer">
+              <svg class="platform-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 20c-4 1-4-2-6-2m12 4v-4a3.5 3.5 0 0 0-1-2.7c3.3-.4 6.8-1.6 6.8-7.3a5.7 5.7 0 0 0-1.5-4c.2-1 .1-2-.4-3 0 0-1.2-.4-4 1.5a14 14 0 0 0-7 0C5.1.6 3.9 1 3.9 1c-.5 1-.6 2-.4 3A5.7 5.7 0 0 0 2 8c0 5.7 3.5 6.9 6.8 7.3A3.5 3.5 0 0 0 8 18v4"/></svg>
+              <span>GitHub</span>
+              <svg class="external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="profile-link spotify" href="https://open.spotify.com/user/31wxrxbnvws63sdriqfgkuebnpma?si=0bbf3c60ed25491c" target="_blank" rel="noopener noreferrer">
+              <svg class="platform-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M7 9c3-1 7-1 10 1M8 12c3-.8 5.8-.5 8 1M9 15c2-.5 4-.3 6 .7"/></svg>
+              <span>Spotify</span>
+              <svg class="external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="profile-link letterboxd" href="https://boxd.it/hV36p" target="_blank" rel="noopener noreferrer">
+              <svg class="platform-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="12" r="4"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="12" r="4"/></svg>
+              <span>Letterboxd</span>
+              <svg class="external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="profile-link serializd" href="https://srlzd.com/u/akaMusti" target="_blank" rel="noopener noreferrer">
+              <svg class="platform-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M3 10h18M7 5l3 5m3-5 3 5m-6 4 5 2.5-5 2.5z"/></svg>
+              <span>Serializd</span>
+              <svg class="external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="profile-link codeberg" href="https://codeberg.org/akaMusti" target="_blank" rel="noopener noreferrer">
+              <svg class="platform-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 20 9-16 9 16H3Zm6-2 3-8 6 8"/></svg>
+              <span>Codeberg</span>
+              <svg class="external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+          </li>
+        </ul>
+      </nav>
+      <p class="link-note">Bağlantılar yeni sekmede açılır.</p>
+    </main>
   </body>
 </html>

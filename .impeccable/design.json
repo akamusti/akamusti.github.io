@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-29T17:00:44.202462+00:00",
+  "title": "Design System: akaMusti",
+  "extensions": {
+    "colorMeta": {
+      "base": {
+        "role": "neutral",
+        "displayName": "Base",
+        "canonical": "#1e1e2e",
+        "tonalRamp": [
+          "#22222a",
+          "#37374d",
+          "#4e4e6e",
+          "#686892",
+          "#8b8bac",
+          "#afafc6",
+          "#d2d2df",
+          "#f1f1f4"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface",
+        "canonical": "#313244",
+        "tonalRamp": [
+          "#232329",
+          "#3a3b4b",
+          "#52536b",
+          "#6d6e8d",
+          "#8f90a8",
+          "#b1b2c3",
+          "#d4d4de",
+          "#f1f1f3"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Text",
+        "canonical": "#cdd6f4",
+        "tonalRamp": [
+          "#1a2032",
+          "#203064",
+          "#2e448f",
+          "#3d5bbd",
+          "#6980ce",
+          "#97a7dd",
+          "#c5ceec",
+          "#eef0f6"
+        ]
+      },
+      "subtext": {
+        "role": "neutral",
+        "displayName": "Subtext",
+        "canonical": "#a6adc8",
+        "tonalRamp": [
+          "#22242b",
+          "#363b4f",
+          "#4d5470",
+          "#656f95",
+          "#8991ae",
+          "#adb2c7",
+          "#d2d4e0",
+          "#f1f1f4"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "canonical": "#9399b2",
+        "tonalRamp": [
+          "#232429",
+          "#393d4b",
+          "#52576b",
+          "#6c738e",
+          "#8e93a9",
+          "#b1b4c3",
+          "#d4d6de",
+          "#f1f2f3"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Accent",
+        "canonical": "#cba6f7",
+        "tonalRamp": [
+          "#251636",
+          "#3e166f",
+          "#591f9d",
+          "#7629d0",
+          "#9659de",
+          "#b68ce8",
+          "#d7bff2",
+          "#f2edf8"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Border",
+        "canonical": "#38394e",
+        "tonalRamp": [
+          "#232329",
+          "#3a3a4b",
+          "#52536b",
+          "#6d6e8d",
+          "#8e90a9",
+          "#b1b2c3",
+          "#d4d4de",
+          "#f1f1f3"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "identity": {
+        "displayName": "Identity",
+        "purpose": "Profile name."
+      },
+      "introduction": {
+        "displayName": "Introduction",
+        "purpose": "Original short introduction."
+      },
+      "profile-link": {
+        "displayName": "Profile Link",
+        "purpose": "Destination labels."
+      },
+      "link-note": {
+        "displayName": "Link Note",
+        "purpose": "New-tab behavior note."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "interaction",
+        "value": "140ms ease-out",
+        "purpose": "Row background and external-arrow color/transform."
+      },
+      {
+        "name": "hover-arrow",
+        "value": "translate(2px, -2px)",
+        "purpose": "Fine-pointer hover only; removed for reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "540px",
+        "condition": "max-width: 540px"
+      },
+      {
+        "name": "narrow",
+        "value": "360px",
+        "condition": "max-width: 360px"
+      }
+    ],
+    "focus": {
+      "outline": "2px solid #cba6f7",
+      "outlineOffset": "3px"
+    },
+    "rampNote": "Tonal ramps are synthesized panel metadata, not additional shipped CSS tokens."
+  },
+  "components": [
+    {
+      "name": "Profile Link",
+      "kind": "nav",
+      "refersTo": "profile-link",
+      "description": "Shared desktop destination row.",
+      "html": "<a class=\"ds-profile-link ds-x\" href=\"https://x.com/aakamusti\" target=\"_blank\" rel=\"noopener noreferrer\">\n              <svg class=\"ds-platform-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m5 4 14 16M19 4 5 20\"/></svg>\n              <span>Twitter / X</span>\n              <svg class=\"ds-external-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 17 17 7M7 7h10v10\"/></svg>\n            </a>",
+      "css": ".ds-profile-link { display:flex; align-items:center; gap:18px; min-height:62px; box-sizing:border-box; padding:12px 14px; border-radius:10px; color:#cdd6f4; text-decoration:none; font:500 16px/1.5 \"Manrope\",sans-serif; touch-action:manipulation; transition:background-color 140ms ease-out; } .ds-platform-icon { width:22px; height:22px; flex:none; color:#a6adc8; } .ds-external-icon { width:18px; height:18px; flex:none; margin-left:auto; color:#9399b2; transition:color 140ms ease-out,transform 140ms ease-out; } .ds-profile-link:focus-visible { outline:2px solid #cba6f7; outline-offset:3px; background:#313244; } .ds-profile-link:focus-visible .ds-external-icon { color:#cba6f7; } .ds-profile-link:active { background:#313244; } @media(hover:hover) and (pointer:fine) { .ds-profile-link:hover { background:#313244; } .ds-profile-link:hover .ds-platform-icon,.ds-profile-link:hover .ds-external-icon { color:#cba6f7; } .ds-profile-link:hover .ds-external-icon { transform:translate(2px,-2px); } } @media(prefers-reduced-motion:reduce) { .ds-profile-link,.ds-external-icon { transition:none; } .ds-profile-link:hover .ds-external-icon { transform:none; } }"
+    },
+    {
+      "name": "Compact Profile Link",
+      "kind": "nav",
+      "refersTo": "profile-link-mobile",
+      "description": "The same row at widths up to 540px.",
+      "html": "<a class=\"ds-profile-link ds-x\" href=\"https://x.com/aakamusti\" target=\"_blank\" rel=\"noopener noreferrer\">\n              <svg class=\"ds-platform-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m5 4 14 16M19 4 5 20\"/></svg>\n              <span>Twitter / X</span>\n              <svg class=\"ds-external-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 17 17 7M7 7h10v10\"/></svg>\n            </a>",
+      "css": ".ds-profile-link { display:flex; align-items:center; gap:18px; min-height:62px; box-sizing:border-box; padding:12px 14px; border-radius:10px; color:#cdd6f4; text-decoration:none; font:500 16px/1.5 \"Manrope\",sans-serif; touch-action:manipulation; transition:background-color 140ms ease-out; } .ds-platform-icon { width:22px; height:22px; flex:none; color:#a6adc8; } .ds-external-icon { width:18px; height:18px; flex:none; margin-left:auto; color:#9399b2; transition:color 140ms ease-out,transform 140ms ease-out; } .ds-profile-link:focus-visible { outline:2px solid #cba6f7; outline-offset:3px; background:#313244; } .ds-profile-link:focus-visible .ds-external-icon { color:#cba6f7; } .ds-profile-link:active { background:#313244; } @media(hover:hover) and (pointer:fine) { .ds-profile-link:hover { background:#313244; } .ds-profile-link:hover .ds-platform-icon,.ds-profile-link:hover .ds-external-icon { color:#cba6f7; } .ds-profile-link:hover .ds-external-icon { transform:translate(2px,-2px); } } @media(prefers-reduced-motion:reduce) { .ds-profile-link,.ds-external-icon { transition:none; } .ds-profile-link:hover .ds-external-icon { transform:none; } } .ds-profile-link { min-height:54px; gap:16px; padding:10px 14px; font-size:15px; } .ds-platform-icon { width:20px; height:20px; }"
+    },
+    {
+      "name": "Identity",
+      "kind": "custom",
+      "description": "Profile name and original short introduction.",
+      "html": "<div class=\"ds-identity\"><h1>akaMusti</h1><p>Ben Musti. Anlatılacak bir şey yok.</p></div>",
+      "css": ".ds-identity { font-family:\"Manrope\",sans-serif; color:#cdd6f4; min-width:0; } .ds-identity h1 { margin:0; font-size:36px; font-weight:700; line-height:1.2; letter-spacing:-.04em; } .ds-identity p { margin:10px 0 0; color:#a6adc8; font-size:13px; line-height:1.7; } @media(max-width:540px) { .ds-identity h1 { font-size:30px; } .ds-identity p { margin-top:6px; font-size:12px; } } @media(max-width:360px) { .ds-identity h1 { font-size:28px; } }"
+    },
+    {
+      "name": "New-tab Note",
+      "kind": "custom",
+      "description": "Static clarification below destinations.",
+      "html": "<p class=\"ds-link-note\">Bağlantılar yeni sekmede açılır.</p>",
+      "css": ".ds-link-note { margin:26px 0 0; color:#9399b2; font:400 12px/1.6 \"Manrope\",sans-serif; text-align:center; } @media(max-width:540px) { .ds-link-note { margin-top:22px; } }"
+    },
+    {
+      "name": "Profile Avatar",
+      "kind": "custom",
+      "refersTo": "avatar",
+      "description": "Small circular identity photograph; source is assets/images/profile.jpg.",
+      "html": "<img class=\"ds-avatar\" src=\"assets/images/profile.jpg\" alt=\"akaMusti profil görseli\" width=\"735\" height=\"744\">",
+      "css": ".ds-avatar { display:block; width:76px; height:76px; flex:none; object-fit:cover; border-radius:50%; } @media(max-width:540px) { .ds-avatar { width:64px; height:64px; } } @media(max-width:360px) { .ds-avatar { width:56px; height:56px; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Quiet Profile Index",
+    "overview": "A quiet, compact profile index in dark Catppuccin Mocha. Identity and destination labels carry the page; color is restrained, and the original introduction remains a small supporting line.\n\nThe single column is flat and direct. A modest circular avatar anchors the name, with no poster treatment, promotional slogan, decorative ornament, or card grid.",
+    "keyCharacteristics": [
+      "One narrow column with seven equally weighted destinations.",
+      "Locally hosted Manrope and restrained inline SVG marks.",
+      "Mauve interaction cues over dark neutral surfaces."
+    ],
+    "rules": [
+      {
+        "name": "The Single Accent Rule",
+        "body": "Use mauve for interaction cues; all seven destinations retain the same neutral treatment.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Column Rule",
+        "body": "Keep identity and the destination list in one compact column, with the same row structure for every profile.",
+        "section": "layout"
+      }
+    ],
+    "dos": [
+      "Do use the existing Catppuccin colors and local Manrope files.",
+      "Do keep destination rows flat, with 1px dividers and 54px minimum targets at widths up to 540px.",
+      "Do preserve visible keyboard focus, safe-area padding, and reduced-motion behavior."
+    ],
+    "donts": [
+      "Don't add poster avatars, promotional slogans, bento cards, or ornamental sections.",
+      "Don't assign competing brand colors to individual platforms.",
+      "Don't replace SVG icons with text glyphs or remove the external-link cue."
+    ]
+  }
+}
