@@ -122,10 +122,6 @@
       "profile-link": {
         "displayName": "Profile Link",
         "purpose": "Destination labels."
-      },
-      "link-note": {
-        "displayName": "Link Note",
-        "purpose": "New-tab behavior note."
       }
     },
     "shadows": [],
@@ -182,13 +178,6 @@
       "description": "Profile name and original short introduction.",
       "html": "<div class=\"ds-identity\"><h1>akaMusti</h1><p>Ben Musti. Anlatılacak bir şey yok.</p></div>",
       "css": ".ds-identity { font-family:\"Manrope\",sans-serif; color:#cdd6f4; min-width:0; } .ds-identity h1 { margin:0; font-size:36px; font-weight:700; line-height:1.2; letter-spacing:-.04em; } .ds-identity p { margin:10px 0 0; color:#a6adc8; font-size:13px; line-height:1.7; } @media(max-width:540px) { .ds-identity h1 { font-size:30px; } .ds-identity p { margin-top:6px; font-size:12px; } } @media(max-width:360px) { .ds-identity h1 { font-size:28px; } }"
-    },
-    {
-      "name": "New-tab Note",
-      "kind": "custom",
-      "description": "Static clarification below destinations.",
-      "html": "<p class=\"ds-link-note\">Bağlantılar yeni sekmede açılır.</p>",
-      "css": ".ds-link-note { margin:26px 0 0; color:#9399b2; font:400 12px/1.6 \"Manrope\",sans-serif; text-align:center; } @media(max-width:540px) { .ds-link-note { margin-top:22px; } }"
     },
     {
       "name": "Profile Avatar",

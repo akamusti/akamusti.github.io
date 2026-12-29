@@ -68,7 +68,6 @@ h1 { font-size: 36px; font-weight: 700; line-height: 1.2; letter-spacing: -.04em
 .profile-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; background: var(--surface); }
 .profile-link:active { background: var(--surface); }
 .profile-link:focus-visible .external-icon { color: var(--accent); }
-.link-note { margin-top: 26px; color: var(--muted); font-size: 12px; line-height: 1.6; text-align: center; }
 @media (hover: hover) and (pointer: fine) {
   .profile-link:hover { background: var(--surface); }
   .profile-link:hover .platform-icon, .profile-link:hover .external-icon { color: var(--accent); }
@@ -82,7 +81,6 @@ h1 { font-size: 36px; font-weight: 700; line-height: 1.2; letter-spacing: -.04em
   .identity p { margin-top: 6px; font-size: 12px; }
   .profile-link { min-height: 54px; gap: 16px; padding-block: 10px; font-size: 15px; }
   .platform-icon { width: 20px; height: 20px; }
-  .link-note { margin-top: 22px; font-size: 12px; }
 }
 @media (max-width: 360px) {
   body { padding-inline: max(20px, env(safe-area-inset-left)) max(20px, env(safe-area-inset-right)); }
